@@ -51,14 +51,21 @@
 
 <div align="center">
 
-<a href="https://open.spotify.com/track/32nW0L3AHrEasXxB4y4kt4">
-  <img src="https://spotify-github-readme.vercel.app/api/spotify?spotify_url=https://open.spotify.com/track/32nW0L3AHrEasXxB4y4kt4" alt="Gotoubun no Katachi - Nakanoke no Itsutsugo" />
+<a href="https://open.spotify.com/track/6p9nMH9net8AjLCZJZtCLW">
+  <table align="center">
+    <tr>
+      <td width="130" align="center" valign="middle">
+        <img src="https://i.scdn.co/image/ab67616d0000b2733920455e220ddcda838b6341" width="110" style="border-radius: 10px;" alt="Gotobun no Katachi Cover" />
+      </td>
+      <td align="left" valign="middle" style="padding-left: 15px;">
+        <img src="https://img.shields.io/badge/SPOTIFY%20FEATURED-1DB954?style=for-the-badge&logo=spotify&logoColor=white" /><br/>
+        <h3>Gotobun no Katachi</h3>
+        <p><b>Nakanoke no Itsutsugo</b> • <i>Gotoubun no Hanayome ∬ OP</i></p>
+        <img src="https://spotifycodes.com/downloadCode.php?uri=spotify:track:6p9nMH9net8AjLCZJZtCLW" width="260" alt="Spotify Code" />
+      </td>
+    </tr>
+  </table>
 </a>
-
-<br/>
-<br/>
-
-[![Listen on Spotify](https://img.shields.io/badge/Spotify-Gotoubun%20no%20Katachi%20--%20Nakanoke%20no%20Itsutsugo-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/track/32nW0L3AHrEasXxB4y4kt4)
 
 </div>
 
@@ -97,13 +104,6 @@
 
 <br/>
 
-### ⏱️ WakaTime Coding Stats
-
-<img src="https://github-readme-stats-fast.vercel.app/api/wakatime?username=tsubametaa&theme=tokyonight&hide_border=true&layout=compact" alt="WakaTime Stats" />
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
 <br/>
 
 ### 🔥 Commit Streak
@@ -132,8 +132,6 @@
 
 ---
 
-## 🐍 Contribution Graph & Snake Animation
-
 <div align="center">
 
 ### 📈 Activity Graph
@@ -141,14 +139,6 @@
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tsubametaa&theme=tokyo-night&hide_border=true&area=true)](https://github.com/tsubametaa)
 
 <br/>
-
-### 🕹️ Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tsubametaa/tsubametaa/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tsubametaa/tsubametaa/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/tsubametaa/tsubametaa/output/github-contribution-grid-snake-dark.svg" width="100%">
-</picture>
 
 </div>
 
