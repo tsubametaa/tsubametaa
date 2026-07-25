@@ -61,7 +61,7 @@
         <img src="https://img.shields.io/badge/SPOTIFY%20FEATURED-1DB954?style=for-the-badge&logo=spotify&logoColor=white" /><br/>
         <h3>Gotobun no Katachi</h3>
         <p><b>Nakanoke no Itsutsugo</b> • <i>Gotoubun no Hanayome ∬ OP</i></p>
-        <img src="https://spotifycodes.com/downloadCode.php?uri=spotify:track:6p9nMH9net8AjLCZJZtCLW" width="260" alt="Spotify Code" />
+        <img src="https://img.shields.io/badge/▶_Listen_on_Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Listen on Spotify" />
       </td>
     </tr>
   </table>
